@@ -91,6 +91,8 @@ Wichtig für die Syntax: Innerhalb des Code-Blocks **keine Größenangabe** an d
 
 Wenn die Vorlesungsfolien mehrere Beispiele für dasselbe Konzept zeigen (z.B. zwei historische Beispiele für dasselbe Prinzip), reicht in der Zusammenfassung in der Regel **ein** repräsentatives Beispiel – nicht alle. Lieber ein Bild sinnvoll mit einem inhaltlich ergänzenden zweiten Bild kombinieren (z.B. historisches Beispiel + zugehöriges technisches Diagramm nebeneinander), statt zwei ähnliche Beispiele nebeneinanderzustellen. Im Zweifel: das Beispiel behalten, das am direktesten mit dem danebenstehenden Text/Diagramm zusammenhängt.
 
+Das gilt genauso für die Kombination **Bild + Stichpunkte**: Wenn ein eingebundenes Bild (z.B. eine Tabelle oder ein beschriftetes Diagramm) eine Information bereits vollständig und lesbar zeigt, nicht dieselbe Information zusätzlich in eigenen Stichpunkten wiederholen – das Bild ersetzt dann die Stichpunkte, statt sie zu ergänzen. Stichpunkte neben einem Bild lohnen sich nur, wenn sie etwas hinzufügen, das im Bild nicht (oder nicht klausurtauglich knapp) steht, z.B. eine Eselsbrücke, eine Einordnung, oder ein Aspekt, den das Bild nicht abdeckt. Faustregel: Vor dem Schreiben von Stichpunkten zu einem Bild kurz prüfen, ob sie im Wesentlichen nur ablesen, was schon im Bild steht – falls ja, weglassen.
+
 ### Bilder aus PDFs extrahieren
 
 Zwei Fälle, die unterschiedlich behandelt werden müssen:
@@ -113,7 +115,11 @@ Zwei Fälle, die unterschiedlich behandelt werden müssen:
 
 **Seitenzahlen-Falle:** Die Fußzeilen-Seitenzahl auf einer Folie stimmt nicht immer mit dem physischen PDF-Seitenindex überein (z.B. wegen Titel- oder Inhaltsfolien ohne Nummerierung). Verlass dich nicht blind auf eine vermutete Seitenzahl – rendere die vermutete Seite und die 1-2 Seiten davor/danach und schau visuell nach, ob der gesuchte Inhalt wirklich dort ist, bevor du weiter extrahierst.
 
-Extrahierte Bilder landen im selben Attachment-Ordner wie die Quell-PDFs (meist ein "Other Files"-Ordner im Vault, nicht direkt neben der Zusammenfassungs-Notiz), mit einem Dateinamen-Präfix, der auf die Quellvorlesung hinweist (z.B. `einleitung_*.png`, `vertex_*.png`), damit man später nachvollziehen kann, woher ein Bild stammt.
+Extrahierte Bilder landen **eine Ebene unterhalb** des Attachment-Ordners der Quell-PDFs, in einem eigenen Unterordner (z.B. `.../Other Files/<Fach>/Bilder/`), nicht direkt neben den PDFs selbst und nicht direkt neben der Zusammenfassungs-Notiz. Der Unterordner heißt schlicht `Bilder`, sofern der Nutzer keinen anderen Namen vorgibt. Grund: So bleibt der PDF-Ordner aufgeräumt und die (potenziell vielen) extrahierten Zwischenbilder sind klar als generierte Artefakte von den Original-Quelldateien getrennt.
+
+Innerhalb dieses Unterordners bekommt jedes Bild trotzdem einen Dateinamen-Präfix, der auf die Quellvorlesung hinweist (z.B. `einleitung_*.png`, `vertex_*.png`), damit man später nachvollziehen kann, woher ein Bild stammt.
+
+Wichtig beim Verschieben in den Unterordner: Obsidian löst `![[bild.png]]`-Embeds normalerweise über den eindeutigen Dateinamen im gesamten Vault auf, nicht über den vollen Pfad – ein Umzug in den `Bilder`-Unterordner bricht bestehende Links daher in der Regel nicht, **solange der Dateiname im Vault einzigartig ist**. Bei Unsicherheit (z.B. wenn ein Name wie `diagramm.png` mehrfach im Vault vorkommen könnte) kurz mit einem Vault-weiten Suchbefehl prüfen, bevor man sich darauf verlässt.
 
 ## Formeln
 
